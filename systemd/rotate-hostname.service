@@ -1,0 +1,6 @@
+[Unit]
+Description=Rotate system hostname (weekly)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/rotate_hostname.sh
